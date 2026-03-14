@@ -1,0 +1,22 @@
+.container{
+    background-color: purple;
+}
+
+.card-body{
+    background-color: black;
+    color: #fff;
+}
+
+body{
+    background-color: rgb(23, 77, 103);
+}
+
+#gana{
+    background-color: rgb(173, 38, 146);
+}
+
+.head11{
+    text-align: center;
+    /* background-color:yellow; */
+    color: yellow;
+}
